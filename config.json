@@ -1,0 +1,42 @@
+{
+  "crypto": [
+    "bitcoin",
+    "ethereum"
+  ],
+  "vn30": [
+    "VCB",
+    "VHM",
+    "VNM",
+    "BVH",
+    "MSN",
+    "SSI",
+    "TCB",
+    "FPT",
+    "GVR",
+    "PNJ",
+    "HDB",
+    "VPB",
+    "MWG",
+    "MWG",
+    "PNJ",
+    "VIC",
+    "BID",
+    "STB",
+    "MWG",
+    "TPB",
+    "HPG",
+    "KDH",
+    "PDR",
+    "BCM",
+    "REE",
+    "SAB",
+    "VJC",
+    "PLX",
+    "MSN",
+    "GAS"
+  ],
+  "real_estate_feeds": [
+    "https://batdongsan.com.vn/feeds/news.rss",
+    "https://cafef.vn/rss/nhadat.rss"
+  ]
+}
